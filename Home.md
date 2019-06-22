@@ -28,6 +28,6 @@ Improve daily development, deployment and administrative tasks for your PostgreS
 [Free Download Available at https://sourceforge.net/projects/dbglider-devops/](https://sourceforge.net/projects/dbglider-devops/)
 
 # How It Works
-Click [https://www.dbglider.com/how-it-works](https://www.dbglider.com/how-it-works) to see the user guide and the work-flow.
+Click [https://www.dbglider.com/how-it-works](https://www.dbglider.com/db-release-management-workflow) to see the user guide and the work-flow.
 
 
