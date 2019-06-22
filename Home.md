@@ -25,7 +25,7 @@ Manage your MySQL database application with less time, efforts and errors. Defin
 ### DevOps for PostgreSQL
 Improve daily development, deployment and administrative tasks for your PostgreSQL application efficiently.
 
-[Free Download Available at https://sourceforge.net/projects/dbglider-devops/](https://sourceforge.net/projects/dbglider-devops/)
+Free Download Available at [https://sourceforge.net/projects/dbglider-devops/](https://sourceforge.net/projects/dbglider-devops/)
 
 # How It Works
 Click [https://www.dbglider.com/how-it-works](https://www.dbglider.com/db-release-management-workflow) to see the user guide and the work-flow.
